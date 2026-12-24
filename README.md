@@ -6,7 +6,7 @@ From exploring datasets and experimenting with machine learning to creating tool
 
 Currently working on an **AI Book Companion Chatbot** 📚
 
-#**Machine Learning Projects**
+# **Machine Learning Projects**
 
 A few things I've experimented with:
 
