@@ -27,23 +27,20 @@ Turning datasets into insights:
 - [HR Analytics](https://drive.google.com/drive/folders/176BXX6bsb1wjaN-XyPhRSN3jjtNEP-Pd?usp=drive_link)
 
 
-**Some Tools I've Built**
+# **Some Tools I've Built**
 
-YouTube Comment Checker – A tool to analyze YouTube comments.
+- [YouTube Comment Checker](https://github.com/TanvirSinghAneja/YouTube-Comment-Checker) – A tool to analyze YouTube comments.
+- [Blender Cycles Frame Renderer]() – Using Google Colab's GPU to render Blender animation frames. (In Progress)
 
-Blender Cycles Frame Renderer – Using Google Colab's GPU to render Blender animation frames. (In Progress)
-
-**Currently Working On**
+# **Currently Working On**
 
 AI Book Companion – A chatbot that lets you interact with books and ask questions about their content.
 
-**Want to know more about me?**
+# **Want to know more about me?**
 
-My Portfolio
-
-LinkedIn
-
-GitHub
+- [My Portfolio](https://tanvirsinghaneja.my.canva.site/)
+- [LinkedIn](https://www.linkedin.com/in/tanvir-singh-aneja/)
+- [GitHub](https://github.com/TanvirSinghAneja)
 
 Thanks for stopping by! 👋
 
