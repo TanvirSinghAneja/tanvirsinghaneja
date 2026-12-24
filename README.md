@@ -1,4 +1,4 @@
-## Hey there! I'm Tanvir Singh Aneja 👋
+# Hey there! I'm Tanvir Singh Aneja 👋
 
 I'm a Data Analyst who likes building things.
 
