@@ -5,8 +5,7 @@ I'm a Data Analyst who likes building things.
 From exploring datasets and experimenting with machine learning to creating tools and applications, I enjoy turning ideas into something useful.
 
 Currently working on an **AI Book Companion Chatbot** 📚
----
----
+
 # 🤖 **Machine Learning Projects** 
 
 A few things I've experimented with:
