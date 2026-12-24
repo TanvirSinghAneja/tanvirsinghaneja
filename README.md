@@ -5,7 +5,7 @@ I'm a Data Analyst who likes building things.
 From exploring datasets and experimenting with machine learning to creating tools and applications, I enjoy turning ideas into something useful.
 
 Currently working on an **AI Book Companion Chatbot** 📚
-
+---
 # 🤖 **Machine Learning Projects** 
 
 A few things I've experimented with:
@@ -15,7 +15,7 @@ A few things I've experimented with:
 - 🏦 [Bankruptcy Prevention](https://github.com/TanvirSinghAneja/Bankruptcy-Prevention) | [Live Demo](https://bankruptcy-prevention-tanvir.streamlit.app/)
 - 🎯 [Recommendation System](https://github.com/TanvirSinghAneja/recommendation-system) | [Live Demo](https://recommendation-system-tanvir.streamlit.app/)
 - 🔍 [Clustering Analysis](https://github.com/TanvirSinghAneja/Global-Development) | [Live Demo](https://global-development-tanvir.streamlit.app/)
-
+---
  # 📊 **Data Analysis Projects**
 
 Turning datasets into insights:
@@ -25,17 +25,17 @@ Turning datasets into insights:
 - 👥 [CRM Analysis](https://drive.google.com/drive/folders/1V9Xj7bDSnwP4Lei2Q1lRYOyWVIfJZAGL?usp=drive_link)
 - 🤝 [Crowdfunding Analysis](https://drive.google.com/drive/folders/1R4F5GWEjcVk6T08NZgpnqeUt0GSqeL5e?usp=drive_link)
 - 🧑‍💼 [HR Analytics](https://drive.google.com/drive/folders/176BXX6bsb1wjaN-XyPhRSN3jjtNEP-Pd?usp=drive_link)
-
+---
 
 # 🔧 **Some Tools I've Built**
 
 - ▶️ [YouTube Comment Checker](https://github.com/TanvirSinghAneja/YouTube-Comment-Checker) – A tool to analyze YouTube comments.
 - 🎬 [Blender Cycles Frame Renderer]() – Using Google Colab's GPU to render Blender animation frames. (In Progress)
-
+---
 # 🚀 **Currently Working On**
 
 📚 AI Book Companion – A chatbot that lets you interact with books and ask questions about their content.
-
+---
 # 📬 **Want to know more about me?**
 
 - 🌐 [My Portfolio](https://tanvirsinghaneja.my.canva.site/)
