@@ -34,7 +34,7 @@ Turning datasets into insights:
 ---
 # 🚀 **Currently Working On**
 
-📚 AI Book Companion – A chatbot that lets you interact with books and ask questions about their content.
+📚  AI Book Companion – A chatbot that lets you interact with books and ask questions about their content.
 ---
 # 📬 **Want to know more about me?**
 
