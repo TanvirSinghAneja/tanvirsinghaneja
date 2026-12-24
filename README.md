@@ -16,17 +16,16 @@ A few things I've experimented with:
 - [Recommendation System](https://github.com/TanvirSinghAneja/recommendation-system) | [Live Demo](https://recommendation-system-tanvir.streamlit.app/)
 - [Clustering Analysis](https://github.com/TanvirSinghAneja/Global-Development) | [Live Demo](https://global-development-tanvir.streamlit.app/)
 
-**Some Data Analysis Projects**
+ # **Data Analysis Projects**
 
-High Cloud Airlines
+Turning datasets into insights:
 
-Banking Analytics
+- [High Cloud Airlines](https://drive.google.com/drive/folders/1yFiUp5tapedbeSow6dqAfjowr3Io7ce3?usp=drive_link)
+- [Banking Analytics](https://drive.google.com/drive/folders/1h7x7mEE0p7AQh3WaX7dUXxTrFxepyC5m?usp=drive_link)
+- [CRM Analysis](https://drive.google.com/drive/folders/1V9Xj7bDSnwP4Lei2Q1lRYOyWVIfJZAGL?usp=drive_link)
+- [Crowdfunding Analysis](https://drive.google.com/drive/folders/1R4F5GWEjcVk6T08NZgpnqeUt0GSqeL5e?usp=drive_link)
+- [HR Analytics](https://drive.google.com/drive/folders/176BXX6bsb1wjaN-XyPhRSN3jjtNEP-Pd?usp=drive_link)
 
-CRM Analysis
-
-Crowdfunding Analysis
-
-HR Analytics
 
 **Some Tools I've Built**
 
